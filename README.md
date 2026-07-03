@@ -31,30 +31,7 @@ A modern enterprise intranet dashboard developed using Flutter.
 
 ---
 
-## Folder Structure
 
-lib/
-│
-├── screens/
-│ └── dashboard_screen.dart
-│
-├── widgets/
-│ ├── executive_card.dart
-│ ├── quick_links.dart
-│ ├── employee_card.dart
-│ ├── app_tile.dart
-│ ├── event_card.dart
-│ └── spotlight_card.dart
-│
-├── models/
-│
-├── assets/
-│ ├── images/
-│ └── icons/
-│
-└── main.dart
-
----
 
 ## Highlights
 
