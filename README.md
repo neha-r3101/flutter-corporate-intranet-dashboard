@@ -48,3 +48,6 @@ A modern enterprise intranet dashboard developed using Flutter.
 This repository contains a portfolio demonstration only.
 
 All company branding, employee information, and confidential assets have been removed or replaced with placeholder content.
+
+<img width="632" height="1132" alt="image" src="https://github.com/user-attachments/assets/bf91bcfd-70c8-4136-9038-f119329c11a1" />
+
